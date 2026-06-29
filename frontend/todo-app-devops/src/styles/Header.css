@@ -1,0 +1,48 @@
+.header{
+    background:white;
+    padding:20px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.header-title h1{
+    color:#9f25ebef;
+    margin-bottom:5px;
+}
+
+.header-title p{
+    color:#666;
+    font-size:17px;
+}
+
+.header-controls{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+.header-controls input,
+.header-controls select{
+    padding:10px;
+    border:1px solid #ddd;
+    border-radius:6px;
+    min-width:170px;
+}
+
+.add-btn{
+    border:none;
+    background:#9f25ebef;
+    color:white;
+    padding:10px 20px;
+    border-radius:6px;
+    font-size:20px;
+    transition:.3s;
+}
+
+.add-btn:hover{
+    background:#1d4ed8;
+}
